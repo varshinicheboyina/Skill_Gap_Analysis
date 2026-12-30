@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Discover your skill gaps and get a personalized learning roadmap for your next role.">
+  <title>SkillPath — Skill Gap Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SkillPath home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span>skillpath<span class="brand-period">.</span></span>
+    </a>
+    <nav class="topbar-nav" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#analyzer">Skill analyzer</a>
+    </nav>
+    <a class="topbar-cta" href="#analyzer">Get started <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1>Turn your skills into<br>your <span>next opportunity.</span></h1>
+        <p>Find out how your experience lines up with your dream role, then get a clear plan to close the gap.</p>
+        <a class="hero-link" href="#analyzer">Find your skill gaps <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="hero-card">
+          <div class="hero-card-top"><span class="mini-icon">✳</span><span>YOUR CAREER SNAPSHOT</span><span class="card-dots">•••</span></div>
+          <div class="snapshot-label">ROLE READINESS</div>
+          <div class="snapshot-score">72<span>%</span></div>
+          <div class="score-track"><span></span></div>
+          <div class="snapshot-footer"><span class="status-dot"></span> You’re closer than you think</div>
+        </div>
+        <div class="floating-tag tag-top"><span>✦</span> Career clarity</div>
+        <div class="floating-tag tag-bottom"><span class="tag-check">✓</span> A plan made for you</div>
+        <span class="sparkle sparkle-one">✳</span><span class="sparkle sparkle-two">✦</span>
+      </div>
+    </section>
+
+    <section class="analyzer-section" id="analyzer">
+      <div class="section-heading">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR PERSONAL SKILL CHECK</div>
+        <h2>Let’s find your <span>next step.</span></h2>
+        <p>Share your resume and the role you’re aiming for. We’ll take it from there.</p>
+      </div>
+
+      <div class="analyzer-grid">
+        <form class="analyzer-card" id="analysis-form">
+          <div class="form-step"><span>01</span><div><h3>Upload your resume</h3><p>We’ll look for the skills you already bring.</p></div></div>
+          <label class="upload-zone" id="upload-zone" for="resume-file">
+            <input id="resume-file" name="resume" type="file" accept=".pdf,application/pdf" required>
+            <span class="upload-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v3A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="upload-title" id="upload-title">Drop your PDF here, or <strong>browse</strong></span>
+            <span class="upload-subtitle" id="upload-subtitle">PDF only · Your resume is only used for this analysis</span>
+          </label>
+
+          <div class="form-step second-step"><span>02</span><div><h3>Choose your target role</h3><p>Pick the direction you want to grow in.</p></div></div>
+          <label class="select-wrap" for="job-role">
+            <select id="job-role" name="job_role" required>
+              <option value="" selected disabled>Select a job role</option>
+              <option value="backend_developer">Backend Developer</option>
+              <option value="frontend_developer">Frontend Developer</option>
+              <option value="full_stack_developer">Full-Stack Developer</option>
+              <option value="data_analyst">Data Analyst</option>
+              <option value="software_engineer">Software Engineer</option>
+            </select>
+            <span class="select-chevron" aria-hidden="true">⌄</span>
+          </label>
+
+          <button class="analyze-button" id="analyze-button" type="submit">
+            <span class="button-label">Analyze my skills</span><span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="form-note"><span aria-hidden="true">🔒</span> Your resume stays private and secure.</p>
+          <div class="form-message" id="form-message" role="status" aria-live="polite"></div>
+        </form>
+
+        <aside class="what-you-get">
+          <div class="aside-icon" aria-hidden="true">✦</div>
+          <p class="aside-kicker">A little more direction.<br>A lot more confidence.</p>
+          <h3>Know where you stand.<br>See where you can go.</h3>
+          <ul class="benefit-list">
+            <li><span>01</span><div><strong>Your match score</strong><small>See how your current skills line up.</small></div></li>
+            <li><span>02</span><div><strong>Your missing skills</strong><small>Know what to focus on next.</small></div></li>
+            <li><span>03</span><div><strong>Your learning roadmap</strong><small>Get practical topics and project ideas.</small></div></li>
+          </ul>
+          <div class="aside-footer"><span class="avatar-stack"><i>J</i><i>A</i><i>M</i></span><span>Built to help you move forward</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="results-section" id="results" aria-labelledby="results-title" hidden>
+      <div class="results-heading">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR CAREER SNAPSHOT</div><h2 id="results-title">Your next step, <span>made clear.</span></h2></div>
+        <button class="text-button" id="start-over" type="button">Analyze another resume <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="results-grid">
+        <article class="result-card score-card">
+          <div class="result-card-heading"><div><span class="card-kicker">ROLE MATCH</span><h3 id="role-name">Your target role</h3></div><span class="result-symbol" aria-hidden="true">◎</span></div>
+          <div class="score-display"><span id="match-percentage">0</span><small>%</small></div>
+          <div class="result-track"><span id="match-bar"></span></div>
+          <p id="match-caption">Your skills compared with this role’s requirements.</p>
+        </article>
+        <article class="result-card skills-card">
+          <div class="result-card-heading"><div><span class="card-kicker">ALREADY IN YOUR TOOLKIT</span><h3>Matched skills</h3></div><span class="count-pill" id="matched-count">0</span></div>
+          <div class="skill-chips" id="matched-skills"></div>
+        </article>
+        <article class="result-card missing-card">
+          <div class="result-card-heading"><div><span class="card-kicker">ROOM TO GROW</span><h3>Skills to build</h3></div><span class="count-pill" id="missing-count">0</span></div>
+          <div class="skill-chips" id="missing-skills"></div>
+        </article>
+      </div>
+      <div class="roadmap-heading"><div><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR LEARNING ROADMAP</div><h2>Small steps. <span>Real progress.</span></h2></div></div>
+      <div class="recommendations" id="recommendations"></div>
+      <div class="recommendation-message" id="recommendation-message" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="how-title"><div class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE BY DESIGN</div><h2>Clarity in <span>three steps.</span></h2></div>
+      <div class="how-steps">
+        <article><span class="step-number">01</span><div class="step-icon" aria-hidden="true">↥</div><h3>Share your resume</h3><p>Upload a PDF so we can understand the skills and experience you already have.</p></article>
+        <article><span class="step-number">02</span><div class="step-icon" aria-hidden="true">⌕</div><h3>Pick your next role</h3><p>Choose the job you’re working toward and we’ll compare your skills to its needs.</p></article>
+        <article><span class="step-number">03</span><div class="step-icon" aria-hidden="true">✳</div><h3>Get your roadmap</h3><p>Leave with a clear picture of your strengths and ideas for what to learn next.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true">S</span><span>skillpath<span class="brand-period">.</span></span></a><span>Make your next move a confident one.</span></footer>
+</body>
+</html>
