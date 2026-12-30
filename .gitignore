@@ -4,3 +4,4 @@ __pycache__/
 *.py[cod]
 sample_resumes/
 .vscode/
+.DS_Store
